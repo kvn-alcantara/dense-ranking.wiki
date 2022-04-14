@@ -1,7 +1,6 @@
+> Execute todos os comandos dentro da raiz do projeto `~/dense-ranking`
 
-### Setup do projeto
-
-### Opcao 1 - Sail
+### Opção 1: Laravel Sail
 
 Requerimentos:
 - [Docker](https://www.docker.com/get-started/)
@@ -28,7 +27,9 @@ Subir o container do app:
 ./vendor/bin/sail up -d
 ```
 
-### Opcoa 2 - Local
+***
+
+### Opção 2 - Local
 
 Requerimentos:
 - [PHP >= 7.3](https://www.php.net/downloads)
