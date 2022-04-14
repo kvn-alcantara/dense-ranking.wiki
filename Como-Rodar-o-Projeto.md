@@ -13,7 +13,7 @@ Acesse a sua distro por WSL, e clone o repositorio do projeto e entre na pasta c
 git clone https://github.com/kvn-alcantara/dense-ranking.git && cd dense-ranking
 ```
 
-Subir container para usar o composer
+Subir container para usar o composer e instalar dependencias
 ```bash
 docker run --rm \
     -u "$(id -u):$(id -g)" \
