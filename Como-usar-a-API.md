@@ -10,7 +10,7 @@ Para fazer requisições a API, basta utilizar algum cliente HTTP como [Postman]
 
 | Método | URI                     | Descrição                                |
 |--------|-------------------------|------------------------------------------|
-| POST   | api/register            | Registra um novos jogadores              |
+| POST   | api/register            | Registra novos jogadores                 |
 | POST   | api/login               | Autentica o usuário com email e senha    |
 | POST   | api/logout              | Remove a sessão do usuário               |
 
