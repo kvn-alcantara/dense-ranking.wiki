@@ -1,0 +1,1 @@
+Voce encontra uma collection do POSTMAN na raiz do projeto, ela pode ser usada para testar a API e ter uma referencia dos endpoints.
