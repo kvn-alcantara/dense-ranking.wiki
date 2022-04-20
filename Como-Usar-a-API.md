@@ -4,8 +4,14 @@ Para fazer requisições a API, basta utilizar algum cliente HTTP como [Postman]
 
 ## Usuários
 
-- Somente o admin pode criar e alterar informações referentes aos jogos e faz alterações em scores.
-- O jogador pode cadastrar e remover seu score em qualquer jogo mas não pode alterar o valor dele ou altera dados dos jogos.
+Após executar os seeds do banco, deve existir alguns jogadores e o seguinte usuário admin:
+```json
+"email": "kevin@gmail.com",
+"password": "secret"
+```
+Voce deve usar esse usuário para criar jogos e se quiser, criar novos jogadores no endpoint register.
+
+> Somente o admin pode criar e alterar informações referentes aos jogos e fazer alterações em scores. O jogador pode cadastrar e remover seu score em qualquer jogo mas não pode alterar o valor do mesmo.
 
 ## Endpoints
 
