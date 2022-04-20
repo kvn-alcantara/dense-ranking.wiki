@@ -42,3 +42,15 @@ Voce deve usar esse usuário para criar jogos e se quiser, criar novos jogadores
 | POST   | api/games/{game_id}/scores | Criar score para um determinado jogo      |
 | PUT    | api/scores/{id}            | Alterar dados de um score                 |
 | DELETE | api/scores/{id}            | Remover score                             |
+
+## Testes
+
+Para rodas os testes, execute um dos seguintes comandos:
+
+```bash
+./vendor/bin/sail artisan test # Sail
+```
+
+```bash
+php artisan test # Local
+```
