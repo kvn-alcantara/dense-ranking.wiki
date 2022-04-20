@@ -1,5 +1,3 @@
-# Sumario
-
 ## Sobre o Projeto
 - [Objetivo](https://github.com/kvn-alcantara/dense-ranking/wiki/Objetivo)
 - [Implementação do Algoritmo](https://github.com/kvn-alcantara/dense-ranking/wiki/Implementa%C3%A7%C3%A3o-do-Algoritmo)
@@ -12,4 +10,4 @@
 - [Cliente HTTP](https://github.com/kvn-alcantara/dense-ranking/wiki/Como-usar-a-API)
 - [Usuários](https://github.com/kvn-alcantara/dense-ranking/wiki/Como-Usar-a-API#usu%C3%A1rios)
 - [Endpoints](https://github.com/kvn-alcantara/dense-ranking/wiki/Como-Usar-a-API#endpoints)
-- [Testes](https://github.com/kvn-alcantara/dense-ranking/wiki/Como-Usar-a-API#endpoints)
+- [Testes](https://github.com/kvn-alcantara/dense-ranking/wiki/Como-Usar-a-API#testes)
