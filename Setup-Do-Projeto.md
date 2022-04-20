@@ -33,4 +33,11 @@ Utilize o comando abaixo para baixar o repositório do projeto e executar o scri
 git clone https://github.com/kvn-alcantara/dense-ranking.git && cd dense-ranking && sh ./scripts/install.sh
 ```
 
+> Altere as variáveis no arquivo `.env`  para corresponder ao seu ambiente de desenvolvimento local
+
+Execute o comando abaixo para popular o banco de dados e subir o servidor local:
+```bash
+php artisan migrate:fresh --seed && php artisan serve
+```
+
 Tudo pronto! Visite: http://localhost:8000
