@@ -20,6 +20,7 @@ Requerimentos:
 - [PHP >= 7.3](https://www.php.net/downloads)
 - [MySQL](https://dev.mysql.com/downloads/mysql/)
 - [Composer](https://getcomposer.org/download/)
+- Se estiver no windows, vai precisar de um terminal decente. (Ex: [GitBash](https://git-scm.com/download/win))
 - Descomente as linhas abaixo no arquivo `[diretorio_php]/php.ini`:
   - extension=pdo_sqlite
   - extension=mbstring
