@@ -4,7 +4,17 @@ Para fazer requisições a API, basta utilizar algum cliente HTTP como [Postman]
 
 > Todas as rotas exceto login e register são autenticadas e devem possuir o header `Authorization: Bearer <token>`
 
-## Game Endpoints
+## Endpoints
+
+### Authentication
+
+| Método | URI                     | Descrição                                |
+|--------|-------------------------|------------------------------------------|
+| POST   | api/register            | Registra um novos jogadores              |
+| POST   | api/login               | Autentica o usuário com email e senha    |
+| POST   | api/logout              | Remove a sessão do usuário               |
+
+### Games
 
 | Método | URI                     | Descrição                      |
 |--------|-------------------------|--------------------------------|
@@ -13,7 +23,7 @@ Para fazer requisições a API, basta utilizar algum cliente HTTP como [Postman]
 | PUT    | api/games/{id}          | Alterar dados de um jogo       |
 | DELETE | api/games/{id}          | Remover jogo                   |
 
-## Score Endpoints
+### Scores
 
 | Método | URI                        | Descrição                                 |
 |--------|----------------------------|-------------------------------------------|
