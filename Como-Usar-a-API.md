@@ -2,6 +2,11 @@
 
 Para fazer requisições a API, basta utilizar algum cliente HTTP como [Postman](https://www.postman.com/downloads/), existe um arquivo `postman_collection` na raiz do projeto, ele pode ser usado para importar a coleção com todos os endpoints e autenticação da API ja definidos.
 
+## Usuários
+
+- Somente o admin pode criar e alterar informações referentes aos jogos e faz alterações em scores.
+- O jogador pode cadastrar e remover seu score em qualquer jogo mas não pode alterar o valor dele ou altera dados dos jogos.
+
 ## Endpoints
 
 > Todas as rotas exceto login e register são autenticadas e devem possuir o header `Authorization: Bearer <token>`
