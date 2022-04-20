@@ -22,11 +22,11 @@ Requerimentos:
 - [Composer](https://getcomposer.org/download/)
 - Se estiver no windows, vai precisar de um terminal decente. (Ex: [GitBash](https://git-scm.com/download/win))
 - Descomente as linhas abaixo no arquivo `[diretorio_php]/php.ini`:
-  - extension=pdo_sqlite
-  - extension=mbstring
   - extension=fileinfo
-  - extension=pdo_mysql
+  - extension=mbstring
   - extension=openssl
+  - extension=pdo_mysql
+  - extension=pdo_sqlite
 
 Utilize o comando abaixo para baixar o repositório do projeto e executar o script de instalação:
 ```bash
