@@ -10,4 +10,6 @@
 
 ## Utilizando a API
 - [Cliente HTTP](https://github.com/kvn-alcantara/dense-ranking/wiki/Como-usar-a-API)
-- [Testes]
+- [Usuários](https://github.com/kvn-alcantara/dense-ranking/wiki/Como-Usar-a-API#usu%C3%A1rios)
+- [Endpoints](https://github.com/kvn-alcantara/dense-ranking/wiki/Como-Usar-a-API#endpoints)
+- [Testes](https://github.com/kvn-alcantara/dense-ranking/wiki/Como-Usar-a-API#endpoints)
