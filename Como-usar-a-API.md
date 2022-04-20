@@ -16,6 +16,6 @@ Para fazer requisições a API, basta utilizar algum cliente HTTP como [Postman]
 | Método | URI                        | Descrição                                 |
 |--------|----------------------------|-------------------------------------------|
 | GET    | api/games/{game_id}/scores | Pegar todos os scores de determinado jogo |
-| POST   | api/games/{game_id}/scores | Criar scores para um determinado jogo     |
-| PUT    | api/scores/{id}            | Alterar dados de um jogo                  |
-| DELETE | api/scores/{id}            | Remover jogo                              |
+| POST   | api/games/{game_id}/scores | Criar score para um determinado jogo      |
+| PUT    | api/scores/{id}            | Alterar dados de um score                 |
+| DELETE | api/scores/{id}            | Remover score                             |
