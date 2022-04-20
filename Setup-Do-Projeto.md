@@ -32,7 +32,7 @@ Utilize o comando abaixo para baixar o repositório do projeto e executar o scri
 git clone https://github.com/kvn-alcantara/dense-ranking.git && cd dense-ranking && sh ./scripts/install.sh
 ```
 
-> Altere as variáveis no arquivo `.env`  para corresponder ao seu ambiente de desenvolvimento local
+Crie um database chamado `dense-ranking` e altere as variáveis no arquivo `.env` para corresponder ao seu ambiente local.
 
 Execute o comando abaixo para popular o banco de dados e subir o servidor local:
 ```bash
