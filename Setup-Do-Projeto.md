@@ -10,6 +10,10 @@ Acesse a sua distro no WSL e utilize o comando abaixo para baixar o repositório
 git clone https://github.com/kvn-alcantara/dense-ranking.git && cd dense-ranking && sh ./scripts/install-with-sail.sh
 ```
 
+Execute o comando abaixo para popular o banco de dados:
+```bash
+php artisan migrate:fresh --seed
+```
 
 Tudo pronto! Visite: http://localhost
 
