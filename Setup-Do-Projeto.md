@@ -12,7 +12,7 @@ git clone https://github.com/kvn-alcantara/dense-ranking.git && cd dense-ranking
 
 Execute o comando abaixo para popular o banco de dados:
 ```bash
-php artisan migrate:fresh --seed
+./vendor/bin/sail artisan migrate:fresh --seed
 ```
 
 Tudo pronto! Visite: http://localhost
