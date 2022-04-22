@@ -10,6 +10,7 @@ Acesse a sua distro no WSL e utilize o comando abaixo para baixar o repositório
 git clone https://github.com/kvn-alcantara/dense-ranking.git && cd dense-ranking && sh ./scripts/install-with-sail.sh
 ```
 
+
 Tudo pronto! Visite: http://localhost
 
 ***
